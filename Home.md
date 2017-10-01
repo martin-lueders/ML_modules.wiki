@@ -1,5 +1,7 @@
 Welcome to the ML-modules wiki!
 
+![](https://github.com/martin-lueders/ML-modules/blob/master/images/ML_modules.png)
+
 Currently available modules:
 
 * "h-bar": \
