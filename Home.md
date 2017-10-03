@@ -1,6 +1,6 @@
-Welcome to the ML-modules wiki!
+Welcome to the ML_modules wiki!
 
-![](https://github.com/martin-lueders/ML-modules/blob/master/images/ML_modules.png)
+![](https://github.com/martin-lueders/ML_modules/blob/master/images/ML_modules.png)
 
 Currently available modules:
 
