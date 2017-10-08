@@ -1,6 +1,6 @@
 Welcome to the ML_modules wiki!
 
-![](https://github.com/martin-lueders/ML_modules/blob/master/images/ML_modules.png)
+![](https://github.com/martin-lueders/ML_modules/blob/master/images/Rack_2017-10-09_00-01-14.png)
 
 Currently available modules:
 
@@ -32,4 +32,7 @@ If an cable is connected to the "Step" input, it overrides (and disables) the tr
 \
 This is a simple sample & hold combined with a shift register. When a pulse is registered at the trigger ("Trg") input all voltages at the out ports are shifted to the next out port and the current voltage at "In" is held in the first output.
 
+* FreeVerb: \
+\
+VCV port of the well-known Freeverb by Jezar at Dreampoint.
  
