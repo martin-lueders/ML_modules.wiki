@@ -35,4 +35,5 @@ This is a simple sample & hold combined with a shift register. When a pulse is r
 * FreeVerb: \
 \
 VCV port of the well-known Freeverb by Jezar at Dreampoint.
+Note: The outputs are the wet signal only, and at full stereo separation. 
  
