@@ -1,6 +1,6 @@
 Welcome to the ML_modules wiki!
 
-![](https://github.com/martin-lueders/ML_modules/blob/master/images/Rack_2017-10-09_00-01-14.png)
+![](https://github.com/martin-lueders/ML_modules/blob/master/images/ML_modules.png)
 
 Currently available modules:
 
@@ -37,3 +37,6 @@ This is a simple sample & hold combined with a shift register. When a pulse is r
 VCV port of the well-known Freeverb by Jezar at Dreampoint.
 Note: The outputs are the wet signal only, and at full stereo separation. 
  
+* Sum8: \
+\
+Simple 8-in 1-out summer (unity mixer).
