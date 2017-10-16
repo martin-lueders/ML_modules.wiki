@@ -37,6 +37,6 @@ This is a simple sample & hold combined with a shift register. When a pulse is r
 VCV port of the well-known Freeverb by Jezar at Dreampoint.
 Note: The outputs are the wet signal only, and at full stereo separation. 
  
-* Sum8: \
+* Sum: \
 \
 Simple 8-in 1-out summer (unity mixer).
