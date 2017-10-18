@@ -21,10 +21,11 @@ Allowed Semitones also can be toggled by using feeding a 1 V/Oct CV to the "Note
 The dual trigger buffer has two channels with two inputs ("Arm", "In") and an output ("Out"). If the system is not armed, trigger signals on "In" will not be passed to "Out". A trigger pulse on the "Arm" input arms the system. When the system is armed, a trigger pulse on "In" will be passed to "Out" and the system will be disarmed.\
 The second channel works the same way, but both inputs are individually normalled to the first channel, if not connected. 
 
-* Sequential Switch: \
+* Sequential Switches : \
 \
-This is a 8-In to 1-Out sequential switch. The knob at the top controls how many steps will be used (cycled through). This can also be controlled by the CV input (which overrides the knob, if connected). The "Steps" CV input uses a range from 0-8 V. \
-The sockets "1" - "8" are the CV inputs, which are rerouted to "Out".  The LED buttons next to the inputs can be used to manually set a specific step (if the "Step" CV is not connected).\
+These are a 8-In to 1-Out and a 1-In to 8-Out sequential switches. The knob at the top controls how many steps will be used (cycled through). This can also be controlled by the CV input (which overrides the knob, if connected). The "Steps" CV input uses a range from 0-8 V. \
+
+For the 8 to 1 switch, the sockets "1" - "8" are the CV inputs, which are rerouted to "Out".  The LED buttons next to the inputs can be used to manually set a specific step (if the "Step" CV is not connected). For the 1 to 8 switch, the direction of Ins and Outs is reversed.\
 The trigger inputs "Up", "Reset" and "Down" step through the inputs, cycling at the selected number of steps. "Reset" sets the position back to step "1". \
 If an cable is connected to the "Step" input, it overrides (and disables) the trigger inputs as well as the manual selection. The voltage is expected to be in the 0-8V range and is internally rescaled to the set number of steps.
 
@@ -40,3 +41,7 @@ Note: The outputs are the wet signal only, and at full stereo separation.
 * Sum: \
 \
 Simple 8-in 1-out summer (unity mixer).
+
+* Constants: \
+\
+This simple module just creates reference voltages corresponding to plus (right column) and minus (left column) voltages corresponding to 1, 2, 3, 4, 5, 7, and 12 semitone intervals respectively.
