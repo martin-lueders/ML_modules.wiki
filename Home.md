@@ -55,4 +55,6 @@ Simple trigger counter. The Length dial sets the number of triggers to count and
 If LENGTH has reached, the next pulse on IN will generate a pulse on STOP OUT, which can be used to start another counter. sequencer, or even restart the counter itself.\
 The START OUT simply passes through the START IN pulse, and STOP IN can be used to stop the counter before it has reached the set number of pulses.
 
-
+* Trigger delay:
+\
+This module is a simple dual trigger delay with controllable delay time and pulse length.
