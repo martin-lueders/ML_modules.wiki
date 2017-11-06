@@ -12,3 +12,10 @@ The MIX parameter determines another aspect of the CV replacement. MIX=0 retains
 
 The OUT1 port gives the value of the head of the shift register, i.e. just the value which has been operated on, while OUT2 gives a value from further into the shift register chain. The offset can be set by the small knob.
 
+
+**NOTES**:
+
+Make sure you your trigger does not get delayed more than the CV input. For example, if you use a SEQ-3 sequencer to provide
+CV input to A and B and also the SEQ-3 GATE output to the Trigger input of Evolution, all is fine. If, however, you introduce a quantizer or scaler inbetween the SEQ-3 and the Evolution, you should delay the trigger signal by the same amount, otherwise the signal will change AFTER the trigger arrives, and the trigger stores the old value.
+
+This is not a problem of Evolution, but simply a fact of digital (sample-wise) processing. The same is true for the normal S&H or any 'sampling' module.  
