@@ -42,3 +42,7 @@ The START OUT simply passes through the START IN pulse, and STOP IN can be used 
 * Trigger delay:
 \
 This module is a simple dual trigger delay with controllable delay time and pulse length.
+
+* OctaPlus and OctaTimes:
+\
+Simple utility modules. For details see [here.](https://github.com/martin-lueders/ML_modules/wiki/OctaPlus-and-OctaTimes)
