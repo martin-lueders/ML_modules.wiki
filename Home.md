@@ -4,7 +4,7 @@ Welcome to the ML_modules wiki!
 
 Currently available modules:
 
-* [Quantizers](https://github.com/martin-lueders/ML_modules/wiki/Quantizers):  **"h-bar"** and **Quantum** \
+* [Quantizers](https://github.com/martin-lueders/ML_modules/wiki/Quantizers):  **"h-bar"** and **Quantum** 
 
 
 * Trigger Buffer: \
