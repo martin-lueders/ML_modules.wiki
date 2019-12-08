@@ -1,6 +1,6 @@
 ## Sequential Switches
 
-![SeqSwitches image](https://github.com/martin-lueders/ML_modules/blob/master/images/SeqSwitches.png)
+![SeqSwitches image](https://github.com/martin-lueders/ML_modules/blob/v1/images/SeqSwitches.png)
 
 These are a 8-In to 1-Out and a 1-In to 8-Out sequential switches. The knob at the top controls how many steps will be used (cycled through). This can also be controlled by the CV input (which overrides the knob, if connected). The "Steps" CV input uses a range from 0-8 V. \
 For the 8 to 1 switch, the sockets "1" - "8" are the CV inputs, which are rerouted to "Out".  The LED buttons next to the inputs can be used to manually set a specific step (if the "Step" CV is not connected). For the 1 to 8 switch, the direction of Ins and Outs is reversed.\
