@@ -17,8 +17,7 @@ The number of channels is determined by the knob, if no cable is connected to 'C
 The dual trigger buffer has two channels with two inputs ("Arm", "In") and an output ("Out"). If the system is not armed, trigger signals on "In" will not be passed to "Out". A trigger pulse on the "Arm" input arms the system. When the system is armed, a trigger pulse on "In" will be passed to "Out" and the system will be disarmed.\
 The second channel works the same way, but both inputs are individually normalled to the first channel, if not connected. 
 
-* Sequential Switches : \
-see [here](https://github.com/martin-lueders/ML_modules/wiki/Sequential-Switches)
+* [Sequential Switches](https://github.com/martin-lueders/ML_modules/wiki/Sequential-Switches)
 
 
 * Shift Register: \
@@ -34,6 +33,10 @@ Note: The outputs are the wet signal only, and at full stereo separation.
 \
 Simple 8-in 1-out summer (unity mixer).
 
+* Sum Mk II: \
+\
+8-in 1-out summer with polarity switch per input (unity mixer).
+
 * Constants: \
 \
 This simple module just creates reference voltages corresponding to plus (right column) and minus (left column) voltages corresponding to 1, 2, 3, 4, 5, 7, and 12 semitone intervals respectively.
@@ -48,6 +51,4 @@ The START OUT simply passes through the START IN pulse, and STOP IN can be used 
 \
 This module is a simple dual trigger delay with controllable delay time and pulse length.
 
-* OctaPlus and OctaTimes:
-\
-Simple utility modules. For details see [here.](https://github.com/martin-lueders/ML_modules/wiki/OctaPlus-and-OctaTimes)
+* [OctaPlus and OctaTimes](https://github.com/martin-lueders/ML_modules/wiki/OctaPlus-and-OctaTimes)
