@@ -52,3 +52,9 @@ The START OUT simply passes through the START IN pulse, and STOP IN can be used 
 This module is a simple dual trigger delay with controllable delay time and pulse length.
 
 * [OctaPlus and OctaTimes](https://github.com/martin-lueders/ML_modules/wiki/OctaPlus-and-OctaTimes)
+
+* [PolyArp](https://github.com/martin-lueders/ML_modules/wiki/PolyArp)
+
+* PolySplitter:
+\
+A simply module to split polyphonic signals into two cables, one carrying the first N channels, and the other the remaining channels. This module is in particular meant as a tool for the PolyArp, in order to send groups of channels to different voices.
