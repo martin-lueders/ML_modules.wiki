@@ -4,10 +4,9 @@ Welcome to the ML_modules wiki!
 
 Currently available modules:
 
-* Cloner: \
+* [Cloner](https://github.com/martin-lueders/ML_modules/wiki/Cloner): \
 \
 Takes a monophonic input (or the sum of the channels) and clones it to N polyphonic channels.\
-The number of channels is determined by the knob, if no cable is connected to 'Channels'. If a cable is connected and carries a monophonic signal, the number of channels is 2*V, e.g. 5V -> 10 channels. If the a polyphonic cable is connected, the number of output channels equals the number of those in the 'channels' input. 
 
 * [Quantizers](https://github.com/martin-lueders/ML_modules/wiki/Quantizers):  **"h-bar"** and **Quantum** 
 
