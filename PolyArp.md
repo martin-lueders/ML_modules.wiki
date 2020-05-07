@@ -16,6 +16,10 @@ The behaviour of these two CV inputs is determined by the corresponding S&H swit
 
 Notes are only kept in the note list, when the input gate is high, but they can be kept active by applying a voltage to the 'Hold' jack. In this case, notes are held, until the 'Hold' signal goes low again.
 
+If only a monophonic input is used for GATE and V/Oct, the notes are distributed using the round-robin principle, when 'Hold' is in use. This allows to enter patterns from monophonic sources, such as sequencers.
+
+The LED-Button next to the Hold jack inverts the function of Hold.
+
 
 ## Output section:
 
