@@ -26,6 +26,8 @@ Currently available modules:
 
 * [OctaPlus and OctaTimes](https://github.com/martin-lueders/ML_modules/wiki/OctaPlus-and-OctaTimes)
 
+* [OctaFlop](https://github.com/martin-lueders/ML_modules/wiki/OctaFlop)
+
 * [PolyArp](https://github.com/martin-lueders/ML_modules/wiki/PolyArp)
 
 * [PolyPlitter](https://github.com/martin-lueders/ML_modules/wiki/Poly-Splitter)
