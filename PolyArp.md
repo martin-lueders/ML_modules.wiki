@@ -1,6 +1,6 @@
 The PolyArp is an a polyphonic arpeggiator. The 'Poly' in the name refers to the output section, which provides an independent arpeggiator for each poly-channel of CLOCK input. It is a module, mainly aimed at life performances with a MIDI keyboard as note input.
 
-![PolyArp screenshot](https://github.com/martin-lueders/ML_modules/blob/v1/images/PolyArp.png)
+![PolyArp screenshot](https://github.com/martin-lueders/ML_modules/blob/v1/images/Arpeggiator.png)
 
 ## Top section:
 
