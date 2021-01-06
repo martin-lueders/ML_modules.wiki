@@ -4,56 +4,29 @@ Welcome to the ML_modules wiki!
 
 Currently available modules:
 
-* [Cloner](https://github.com/martin-lueders/ML_modules/wiki/Cloner): \
-\
-Takes a monophonic input (or the sum of the channels) and clones it to N polyphonic channels.\
+* [Cloner](https://github.com/martin-lueders/ML_modules/wiki/Cloner)
 
 * [Quantizers](https://github.com/martin-lueders/ML_modules/wiki/Quantizers):  **"h-bar"** and **Quantum** 
 
-
-* Trigger Buffer: \
-\
-The dual trigger buffer has two channels with two inputs ("Arm", "In") and an output ("Out"). If the system is not armed, trigger signals on "In" will not be passed to "Out". A trigger pulse on the "Arm" input arms the system. When the system is armed, a trigger pulse on "In" will be passed to "Out" and the system will be disarmed.\
-The second channel works the same way, but both inputs are individually normalled to the first channel, if not connected. 
+* [Trigger Buffer](https://github.com/martin-lueders/ML_modules/wiki/Trigger-Buffer) 
 
 * [Sequential Switches](https://github.com/martin-lueders/ML_modules/wiki/Sequential-Switches)
 
+* [Shift Register](https://github.com/martin-lueders/ML_modules/wiki/Shift-Register)
 
-* Shift Register: \
-\
-This is a simple sample & hold combined with a shift register. When a pulse is registered at the trigger ("Trg") input all voltages at the out ports are shifted to the next out port and the current voltage at "In" is held in the first output.
+* [FreeVerb](https://github.com/martin-lueders/ML_modules/wiki/FreeVerb)
 
-* FreeVerb: \
-\
-VCV port of the well-known Freeverb by Jezar at Dreampoint.
-Note: The outputs are the wet signal only, and at full stereo separation. 
- 
-* Sum: \
-\
-Simple 8-in 1-out summer (unity mixer).
+* [Mixers](https://github/martin-lueders/ML_modules/wiki/Mixers): **Sum** and **Sum Mk II**
 
-* Sum Mk II: \
-\
-8-in 1-out summer with polarity switch per input (unity mixer).
+* [Constants](https://github.com/martin-lueders/ML_modules/wiki/Constants)
 
-* Constants: \
-\
-This simple module just creates reference voltages corresponding to plus (right column) and minus (left column) voltages corresponding to 1, 2, 3, 4, 5, 7, and 12 semitone intervals respectively.
+* [Counter](https://github.com/martin-lueders/ML_modules/wiki/Counter)
 
-* Counter: \
-\
-Simple trigger counter. The Length dial sets the number of triggers to count and pass on. If a connection is plugged into the Length CV, the knob value is multiplied by (CV/10V). The counter is activated by a pulse on START IN. When the counter is active, gate pulses on IN are passed to OUT as long as the number of pulses has not reached LENGTH. \
-If LENGTH has reached, the next pulse on IN will generate a pulse on STOP OUT, which can be used to start another counter. sequencer, or even restart the counter itself.\
-The START OUT simply passes through the START IN pulse, and STOP IN can be used to stop the counter before it has reached the set number of pulses.
-
-* Trigger delay:
-\
-This module is a simple dual trigger delay with controllable delay time and pulse length.
+* [Trigger delay](https://github.com/martin-lueders/ML_modules/wiki/Trigger-Delay)
 
 * [OctaPlus and OctaTimes](https://github.com/martin-lueders/ML_modules/wiki/OctaPlus-and-OctaTimes)
 
 * [PolyArp](https://github.com/martin-lueders/ML_modules/wiki/PolyArp)
 
-* PolySplitter:
-\
-A simply module to split polyphonic signals into two cables, one carrying the first N channels, and the other the remaining channels. This module is in particular meant as a tool for the PolyArp, in order to send groups of channels to different voices.
+* [PolyPlitter](https://github.com/martin-lueders/ML_modules/wiki/Poly-Splitter)
+
