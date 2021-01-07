@@ -31,8 +31,7 @@ The output 'Gate' forwards the gates of the 'Clock', if here are notes in the li
 
 ## Example video:
 
-The module can be seen in action in this little [example](https://youtu.be/0z3gqzM4RRg).
-
+The module can be seen in action in this little [YouTube video](https://youtu.be/0z3gqzM4RRg).
 
 
 
