@@ -29,6 +29,9 @@ Each channel represents an independent arpeggiator, but all use the same note li
 The output 'Gate' forwards the gates of the 'Clock', if here are notes in the list. 'V/Oct' is the pitch information for the played note, and CV1/CV2 are the optional control voltages.
 
 
+## Example video:
+
+The module can be seen in action in this little [example](https://youtu.be/0z3gqzM4RRg).
 
 
 
