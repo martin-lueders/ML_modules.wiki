@@ -1,6 +1,5 @@
-## Sequential Switches
-
-![SeqSwitches image](https://github.com/martin-lueders/ML_modules/blob/v1/images/SeqSwitches.png)
+![SeqSwitches image](https://github.com/martin-lueders/ML_modules/blob/v1/images/SeqSwitch.png)
+![SeqSwitches image](https://github.com/martin-lueders/ML_modules/blob/v1/images/SeqSwitch2.png)
 
 These are a 8-In to 1-Out and a 1-In to 8-Out sequential switches. The knob at the top controls how many steps will be used (cycled through). This can also be controlled by the CV input (which overrides the knob, if connected). The "Steps" CV input uses a range from 0-8 V. \
 For the 8 to 1 switch, the sockets "1" - "8" are the CV inputs, which are rerouted to "Out".  The LED buttons next to the inputs can be used to manually set a specific step (if the "Step" CV is not connected). For the 1 to 8 switch, the direction of Ins and Outs is reversed.\
@@ -10,8 +9,3 @@ The 1 to 8 switch has two different operation modes, accessible through the cont
 "Zero": The inactive outputs send 0V.\
 "Last": The inactive outputs send the last voltage. This is basically a shift register which can be operated in arbitrary order.
 
-## Triggered Switches
-
-![Triggered Switch image](https://github.com/martin-lueders/ML_modules/blob/master/images/Triggered_Switches.png)
-
-The triggered switches follow the philosophy of the sequential switches with the main difference that a step is not selected via a control voltage, or the up/down triggers, but directly by a trigger pulse to the corresponding row of the switch.
