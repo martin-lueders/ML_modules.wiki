@@ -16,7 +16,7 @@ Currently available modules:
 
 * [FreeVerb](https://github.com/martin-lueders/ML_modules/wiki/FreeVerb)
 
-* [Mixers](https://github/martin-lueders/ML_modules/wiki/Mixers): **Sum** and **Sum Mk II**
+* [Mixers](https://github.com/martin-lueders/ML_modules/wiki/Mixers): **Sum** and **Sum Mk II**
 
 * [Constants](https://github.com/martin-lueders/ML_modules/wiki/Constants)
 
